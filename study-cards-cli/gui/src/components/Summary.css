@@ -1,0 +1,134 @@
+.summary {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+}
+
+.summary__title {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.summary__stats {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.summary__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 12px;
+  min-width: 100px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.summary__stat--correct .summary__stat-value {
+  color: #2e7d32;
+}
+
+.summary__stat--incorrect .summary__stat-value {
+  color: #c62828;
+}
+
+.summary__stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.summary__stat-label {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+
+.summary__rounds {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.summary__details {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.summary__details-title {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 0.75rem;
+}
+
+.summary__detail-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.summary__detail-question {
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 0.25rem;
+}
+
+.summary__detail-result {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0;
+}
+
+.summary__actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.summary__btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.summary__btn--primary {
+  background: #1a5fb4;
+  color: #fff;
+}
+
+.summary__btn--primary:hover {
+  background: #14508c;
+}
+
+.summary__btn--secondary {
+  background: #f0f0f0;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.summary__btn--secondary:hover {
+  background: #e0e0e0;
+}
+
+@media (max-width: 480px) {
+  .summary__stats {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .summary__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .summary__btn {
+    width: 100%;
+  }
+}

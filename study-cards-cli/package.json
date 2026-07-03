@@ -1,0 +1,28 @@
+{
+  "name": "study-cards-cli",
+  "version": "1.0.0",
+  "description": "Minimalist CLI for studying flashcards from Markdown files",
+  "type": "module",
+  "bin": {
+    "study-cards": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "start": "tsx src/cli/index.ts",
+    "build": "tsc",
+    "build:gui": "cd gui && npm run build",
+    "dev:gui": "cd gui && npm run dev",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:gui": "cd gui && npm test",
+    "lint": "biome check src/",
+    "lint:fix": "biome check --write src/"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "tsx": "^4.19.0",
+    "@biomejs/biome": "^1.9.0",
+    "@types/node": "^22.0.0"
+  },
+  "dependencies": {}
+}
